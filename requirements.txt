@@ -1,0 +1,10 @@
+# Temel Arayüz ve Grafik Kütüphaneleri
+PyQt5==5.15.10
+matplotlib==3.8.2
+
+# Ağ Paket Müdahalesi (WinDivert Wrapper)
+pydivert==2.1.0
+
+# Veri İşleme ve Sistem Araçları
+# (Genellikle standart kütüphaneler kullanılır ancak sürüm uyumluluğu için not edilmiştir)
+numpy>=1.26.0
